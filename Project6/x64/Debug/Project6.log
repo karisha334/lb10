@@ -1,0 +1,12 @@
+﻿  MyForm.cpp
+  main.cpp
+  .NETFramework,Version=v4.7.2.AssemblyAttributes.cpp
+  Создание кода...
+C:\Users\user\source\repos\Project6\Project6\MyForm.h(122,21): warning C4101: ex: неиспользованная локальная переменная
+  (компиляция исходного файла "MyForm.cpp")
+  
+C:\Users\user\source\repos\Project6\Project6\MyForm.h(122,21): warning C4101: ex: неиспользованная локальная переменная
+  (компиляция исходного файла "main.cpp")
+  
+  MyForm.obj : обнаружен модуль MSIL; для MSIL последовательная компоновка отключена; выполняется полная компоновка
+  Project6.vcxproj -> C:\Users\user\source\repos\Project6\x64\Debug\Project6.exe
